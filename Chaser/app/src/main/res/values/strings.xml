@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Chaser</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="registertwo">Register</string>
+    <string name="click_to_login">Click to Login</string>
+    <string name="login">Login</string>
+    <string name="logintwo">Login</string>
+    <string name="upload_images">Upload Images</string>
+    <string name="select_image">Select Image</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="bucketist_views">Bucketist Views</string>
+    <string name="bucket_list_views">Bucket List Views</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="sos">Sos</string>
+    <string name="book_hoilday">Book Hoilday</string>
+    <string name="use_this_up_to_start_and_end_everday_with_beautiful_views">Use this up to start and end everday with beautiful views</string>
+    <string name="save">Save</string>
+    <string name="journal">Journal</string>
+    <string name="savetwo">Save</string>
+    <string name="my_journal">My Journal</string>
+    <string name="upload_imagetwo">Upload Image</string>
+    <string name="save_image">Save Image</string>
+    <string name="delete_image">Delete Image</string>
+    <string name="total_images_0">Total images: 0</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="default_web_client_id">841975509574-lvm1eneaor4g7cj9vhc37a7uuajn84r2.apps.googleusercontent.com</string>
+    <string name="or_sign_up_with_google_account">Or Sign Up with Google Account</string>
+    <string name="compass">Compass</string>
+    <string name="enter_a_city">Enter a city</string>
+    <string name="set_language">Set Language</string>
+    <string name="ready_to_set_off_on_and_adventure">Ready to set off on and Adventure?</string>
+    <string name="save_your_memories_all_in_once_place">Save your memories all in once place...</string>
+    <string name="light_or_dark_mode">Light or Dark Mode</string>
+    <string name="set_up_the_application_the_way_you_d_like">Set up the Application the way you\'d like</string>
+
+</resources>

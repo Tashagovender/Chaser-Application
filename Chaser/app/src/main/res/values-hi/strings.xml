@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">खदेरनेवाला</string>
+    <string name="register">पंजीकरण करवाना</string>
+    <string name="email">ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="registertwo">पंजीकरण करवाना</string>
+    <string name="click_to_login">लॉग इन करने के लिए क्लिक करें</string>
+    <string name="login">लॉग इन करें</string>
+    <string name="logintwo">लॉग इन करें</string>
+    <string name="upload_images">छवियाँ अपलोड करें</string>
+    <string name="select_image">छवि का चयन करें</string>
+    <string name="upload_image">तस्विर अपलोड करना</string>
+    <string name="bucketist_views">बकेटिस्ट विचार</string>
+    <string name="bucket_list_views">बकेट सूची दृश्य</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="sos">मुसीबत का इशारा</string>
+    <string name="book_hoilday">हॉलिडे बुक करें</string>
+    <string name="use_this_up_to_start_and_end_everday_with_beautiful_views">हर दिन की शुरुआत और अंत खूबसूरत दृश्यों के साथ करने के लिए इसका उपयोग करें</string>
+    <string name="save">बचाना</string>
+    <string name="journal">पत्रिका</string>
+    <string name="savetwo">बचाना</string>
+    <string name="my_journal">मेरा जर्नल</string>
+    <string name="upload_imagetwo">तस्विर अपलोड करना</string>
+    <string name="save_image">चित्र को सेव करें</string>
+    <string name="delete_image">छवि हटाएँ</string>
+    <string name="total_images_0">कुल छवियाँ: 0</string>
+    <string name="sign_in_with_google">Google से साइन इन करें</string>
+    <string name="default_web_client_id">841975509574-lvm1eneaor4g7cj9vhc37a7uuajn84r2.apps.googleusercontent.com</string>
+    <string name="or_sign_up_with_google_account">या Google खाते से साइन अप करें</string>
+    <string name="compass">दिशा सूचक यंत्र</string>
+    <string name="enter_a_city">एक शहर दर्ज करें</string>
+    <string name="set_language">भाषा सेट करें</string>
+
+</resources>

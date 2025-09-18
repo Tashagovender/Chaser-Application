@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Chaser" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+    <!-- Dark mode -->
+    <!--Screenbackground if dark mode on-->
+    <style name="SCREEN">
+        <item name="android:background">#322C2C</item>
+    </style>
+
+    <!--Texts background if dark mode on-->
+    <style name="TEXT">
+        <item name="android:textColor">#ECE6E6</item>
+    </style>
+    <!--Button if dark mode is on-->
+    <style name="BUTTON">
+        <item name="android:background">#6D7477</item>
+        <item name="android:textColor">#101010</item>
+    </style>
+</resources>

@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">チェイサー</string>
+    <string name="register">登録する</string>
+    <string name="email">電子メール</string>
+    <string name="password">パスワード</string>
+    <string name="registertwo">登録する</string>
+    <string name="click_to_login">クリックしてログイン</string>
+    <string name="login">ログイン</string>
+    <string name="logintwo">ログイン</string>
+    <string name="upload_images">画像をアップロードする</string>
+    <string name="select_image">画像の選択</string>
+    <string name="upload_image">画像をアップロードする</string>
+    <string name="bucketist_views">バケット主義者の見解</string>
+    <string name="bucket_list_views">バケットリストビュー</string>
+    <string name="phone_number">電話番号</string>
+    <string name="sos">ソス</string>
+    <string name="book_hoilday">ホリデーを予約する</string>
+    <string name="use_this_up_to_start_and_end_everday_with_beautiful_views">一日の始まりと終わりを美しい景色とともにお過ご​​しください。</string>
+    <string name="save">保存</string>
+    <string name="journal">ジャーナル</string>
+    <string name="savetwo">保存</string>
+    <string name="my_journal">私の日記</string>
+    <string name="upload_imagetwo">画像をアップロードする</string>
+    <string name="save_image">画像の保存</string>
+    <string name="delete_image">画像の削除</string>
+    <string name="total_images_0">総画像数: 0</string>
+    <string name="sign_in_with_google">Googleでサインイン</string>
+    <string name="default_web_client_id">841975509574-lvm1eneaor4g7cj9vhc37a7uuajn84r2.apps.googleusercontent.com</string>
+    <string name="or_sign_up_with_google_account">または Google アカウントでサインアップ</string>
+    <string name="compass">コンパス</string>
+    <string name="enter_a_city">都市を入力してください</string>
+    <string name="set_language">言語を設定する</string>
+
+</resources>
